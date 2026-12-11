@@ -33,7 +33,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly("xyz.theprogramsrc:simplecoreapi:0.6.2-SNAPSHOT")
+    compileOnly("xyz.theprogramsrc:simplecoreapi:1.0.1")
     compileOnly("xyz.theprogramsrc:translationsmodule:0.2.0-SNAPSHOT")
     compileOnly("xyz.theprogramsrc:tasksmodule:0.2.0-SNAPSHOT")
 
